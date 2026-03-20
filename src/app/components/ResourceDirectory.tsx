@@ -48,7 +48,7 @@ export function ResourceDirectory() {
         >
           <h1 className="mb-4">Resource Directory</h1>
           <p className="text-muted-foreground">
-            Search and filter through our comprehensive list of community resources
+            Search and filter trusted mental health and basic-needs resources
           </p>
         </motion.div>
 
@@ -58,7 +58,7 @@ export function ResourceDirectory() {
             <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-muted-foreground w-5 h-5" />
             <Input
               type="text"
-              placeholder="Search resources by name, description, or services..."
+              placeholder="Search 211, 988, NAMI, crisis text, housing, food, and more..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               className="pl-10 pr-4 py-3 w-full text-base"

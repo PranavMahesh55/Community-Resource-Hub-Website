@@ -5,31 +5,31 @@ export function VolunteerSection() {
   const opportunities = [
     {
       icon: Package,
-      title: 'Food Bank Volunteer',
-      organization: 'Community Food Bank',
+      title: 'Community Fridge Steward',
+      organization: 'Mutual Aid Network',
       time: 'Weekends, 4 hours',
-      description: 'Help sort and distribute food to families in need.',
+      description: 'Help restock community fridges and sort pantry donations.',
     },
     {
       icon: BookOpen,
-      title: 'Tutor',
-      organization: 'Learning Center for All',
+      title: 'Resource Navigator',
+      organization: '211 Helpline',
       time: 'Flexible hours',
-      description: 'Share your knowledge by tutoring students in various subjects.',
+      description: 'Support residents in identifying local food, housing, and utility resources.',
     },
     {
       icon: HandHeart,
-      title: 'Senior Companion',
-      organization: 'Golden Years Senior Center',
+      title: 'Peer Group Support',
+      organization: 'NAMI',
       time: 'Weekly visits',
-      description: 'Provide companionship and assistance to local seniors.',
+      description: 'Assist with support group logistics and welcome participants.',
     },
     {
       icon: Calendar,
-      title: 'Event Coordinator',
-      organization: 'Community Connect',
+      title: 'Outreach Event Lead',
+      organization: 'Community Action Agency',
       time: 'Monthly events',
-      description: 'Help plan and coordinate community events and programs.',
+      description: 'Coordinate resource fairs focused on rent, utility, and crisis support access.',
     },
   ];
 

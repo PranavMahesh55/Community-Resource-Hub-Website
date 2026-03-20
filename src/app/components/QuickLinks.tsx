@@ -4,52 +4,52 @@ import { Phone, MessageCircle, AlertCircle, Book, Users, Heart } from 'lucide-re
 export function QuickLinks() {
   const quickLinks = [
     {
-      icon: Phone,
-      title: 'Emergency Services',
-      description: 'Access emergency hotlines and crisis support',
-      link: 'tel:911',
+      icon: AlertCircle,
+      title: '988 Lifeline',
+      description: 'Call or chat 24/7 for immediate emotional support',
+      link: 'tel:988',
       color: 'bg-red-100 text-red-700',
       bgColor: 'bg-red-50',
     },
     {
-      icon: MessageCircle,
-      title: 'Crisis Text Line',
-      description: 'Text "HELLO" to 741741',
-      link: 'sms:741741',
-      color: 'bg-purple-100 text-purple-700',
-      bgColor: 'bg-purple-50',
-    },
-    {
-      icon: AlertCircle,
-      title: 'Mental Health Support',
-      description: '24/7 confidential support available',
-      link: 'tel:988',
+      icon: Phone,
+      title: '211 Helpline',
+      description: 'Connect to food, rent, utility, and local services',
+      link: 'tel:211',
       color: 'bg-blue-100 text-blue-700',
       bgColor: 'bg-blue-50',
     },
     {
-      icon: Book,
-      title: 'Resource Guides',
-      description: 'Download comprehensive resource guides',
-      link: '#',
+      icon: MessageCircle,
+      title: 'Crisis Text Line',
+      description: 'Text HOME to 741741 for text-based crisis support',
+      link: 'sms:741741',
       color: 'bg-green-100 text-green-700',
       bgColor: 'bg-green-50',
     },
     {
       icon: Users,
-      title: 'Volunteer',
-      description: 'Get involved in your community',
-      link: '#',
+      title: 'NAMI Support',
+      description: 'Peer groups and family education resources',
+      link: 'https://www.nami.org',
       color: 'bg-orange-100 text-orange-700',
       bgColor: 'bg-orange-50',
     },
     {
-      icon: Heart,
-      title: 'Donate',
-      description: 'Support local organizations',
-      link: '#',
+      icon: Book,
+      title: 'Community Fridge',
+      description: 'Find local no-barrier food sharing locations',
+      link: '/resources',
       color: 'bg-pink-100 text-pink-700',
       bgColor: 'bg-pink-50',
+    },
+    {
+      icon: Heart,
+      title: 'Housing & Utilities',
+      description: 'Get rent and energy bill support through CAA',
+      link: '/resources',
+      color: 'bg-purple-100 text-purple-700',
+      bgColor: 'bg-purple-50',
     },
   ];
 
@@ -67,7 +67,7 @@ export function QuickLinks() {
             Quick Access Resources
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Important contacts and resources available 24/7
+            Fast pathways to trusted mental health and basic-needs support
           </p>
         </motion.div>
 

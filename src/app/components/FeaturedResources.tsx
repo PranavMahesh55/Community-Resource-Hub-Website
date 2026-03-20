@@ -18,7 +18,7 @@ export function FeaturedResources() {
         >
           <h2 className="mb-4">Featured Resources</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Highlighted services making a significant impact in our community
+            Trusted mental health and basic-needs services you can access right now
           </p>
         </motion.div>
 

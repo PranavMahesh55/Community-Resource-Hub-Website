@@ -121,7 +121,7 @@ export function SubmitResourceForm() {
                   value={formData.organizationName}
                   onChange={handleChange}
                   required
-                  placeholder="e.g., Community Food Bank"
+                  placeholder="e.g., County Community Action Agency"
                 />
               </div>
 
@@ -171,7 +171,7 @@ export function SubmitResourceForm() {
                   value={formData.services}
                   onChange={handleChange}
                   required
-                  placeholder="e.g., Food Pantry, Hot Meals, Nutrition Education (comma-separated)"
+                  placeholder="e.g., Crisis counseling, peer support group, utility assistance (comma-separated)"
                 />
                 <p className="text-sm text-gray-500 mt-1">
                   Please separate multiple services with commas

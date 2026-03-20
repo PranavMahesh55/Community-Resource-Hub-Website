@@ -7,15 +7,12 @@ import { Badge } from './ui/badge';
 import { resources, Resource } from '../data/resources';
 
 type NeedCategory = 
-  | 'food' 
-  | 'housing' 
-  | 'mental-health' 
-  | 'legal' 
-  | 'youth' 
-  | 'senior' 
-  | 'healthcare'
-  | 'employment'
-  | 'education';
+  | 'immediate-support'
+  | 'basic-needs'
+  | 'text-support'
+  | 'housing-utilities'
+  | 'peer-support'
+  | 'community-food';
 
 interface NeedOption {
   id: NeedCategory;
@@ -25,27 +22,51 @@ interface NeedOption {
 }
 
 const needOptions: NeedOption[] = [
-  { id: 'food', label: 'Food', description: 'Food pantries, meals, nutrition programs', icon: '🍽️' },
-  { id: 'housing', label: 'Housing', description: 'Emergency shelter, transitional housing, rental assistance', icon: '🏠' },
-  { id: 'mental-health', label: 'Mental Health', description: 'Counseling, therapy, crisis support', icon: '💚' },
-  { id: 'legal', label: 'Legal Help', description: 'Free legal aid, tenant rights, family law', icon: '⚖️' },
-  { id: 'youth', label: 'Youth Programs', description: 'After-school, mentoring, activities for kids', icon: '🎨' },
-  { id: 'senior', label: 'Senior Support', description: 'Services for seniors 55+', icon: '👴' },
-  { id: 'healthcare', label: 'Healthcare', description: 'Medical, dental, vision services', icon: '🏥' },
-  { id: 'employment', label: 'Job Help', description: 'Job training, resume help, career services', icon: '💼' },
-  { id: 'education', label: 'Education', description: 'Tutoring, GED, ESL, computer skills', icon: '📚' },
+  {
+    id: 'immediate-support',
+    label: 'Immediate Support',
+    description: 'Crisis call support through 988 and rapid referrals via 211',
+    icon: '🆘',
+  },
+  {
+    id: 'basic-needs',
+    label: 'Basic Needs Help',
+    description: 'Food, rent, utility support, and local navigation services',
+    icon: '🥫',
+  },
+  {
+    id: 'text-support',
+    label: 'Text-Based Help',
+    description: 'Prefer texting? Connect through Crisis Text Line',
+    icon: '💬',
+  },
+  {
+    id: 'housing-utilities',
+    label: 'Housing & Utilities',
+    description: 'Community Action support for rent and energy bills',
+    icon: '🏠',
+  },
+  {
+    id: 'peer-support',
+    label: 'Peer & Family Support',
+    description: 'NAMI groups, education, and warm support',
+    icon: '🤝',
+  },
+  {
+    id: 'community-food',
+    label: 'Community Fridge',
+    description: 'No-barrier food support through mutual aid networks',
+    icon: '🧊',
+  },
 ];
 
 const categoryMapping: Record<NeedCategory, string[]> = {
-  'food': ['Food Assistance'],
-  'housing': ['Housing'],
-  'mental-health': ['Mental Health'],
-  'legal': ['Legal Aid'],
-  'youth': ['Youth Services'],
-  'senior': ['Senior Services'],
-  'healthcare': ['Healthcare'],
-  'employment': ['Employment'],
-  'education': ['Education'],
+  'immediate-support': ['Mental Health', 'Basic Needs'],
+  'basic-needs': ['Basic Needs'],
+  'text-support': ['Mental Health'],
+  'housing-utilities': ['Basic Needs'],
+  'peer-support': ['Peer Support', 'Mental Health'],
+  'community-food': ['Basic Needs'],
 };
 
 export function GuidedHelper() {
@@ -81,7 +102,7 @@ export function GuidedHelper() {
             <div className="mb-8">
               <h2 className="mb-4">What do you need today?</h2>
               <p className="text-muted-foreground">
-                Let us help you find the right resources. Select what you're looking for, and we'll show you the best matches in our community.
+                Find fast mental health and basic-needs support. Choose what you need and we will show the best matches, including 211, 988, and local peer resources.
               </p>
             </div>
             <Button

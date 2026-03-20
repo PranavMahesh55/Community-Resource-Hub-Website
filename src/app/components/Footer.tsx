@@ -15,7 +15,7 @@ export function Footer() {
               <span className="text-white font-semibold">The Arbor</span>
             </div>
             <p className="text-sm">
-              A place where our community gathers, grows, and flourishes. Connecting residents with vital resources to build a stronger, healthier community.
+              A community-first hub focused on mental health and basic-needs access. We connect residents to trusted, practical, and life-saving support.
             </p>
           </div>
 
@@ -45,10 +45,10 @@ export function Footer() {
           <div>
             <h3 className="text-white font-semibold mb-4">Categories</h3>
             <ul className="space-y-2 text-sm">
-              <li className="hover:text-white transition-colors cursor-pointer">Food Assistance</li>
-              <li className="hover:text-white transition-colors cursor-pointer">Healthcare</li>
-              <li className="hover:text-white transition-colors cursor-pointer">Housing</li>
+              <li className="hover:text-white transition-colors cursor-pointer">Basic Needs</li>
               <li className="hover:text-white transition-colors cursor-pointer">Mental Health</li>
+              <li className="hover:text-white transition-colors cursor-pointer">Peer Support</li>
+              <li className="hover:text-white transition-colors cursor-pointer">Housing & Utilities</li>
             </ul>
           </div>
 
